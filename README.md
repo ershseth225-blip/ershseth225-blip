@@ -48,13 +48,18 @@ I enjoy problem-solving, software development, and creating digital experiences 
 
 ## 📊 GitHub Statistics
 
+<!-- ================= GITHUB STATISTICS ================= -->
+
+## 📊 GitHub Statistics
+
 <div align="center">
 
-<img width="80%" src="https://github-readme-stats.vercel.app/api?username=ershseth225-blip&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ershseth225-blip&theme=tokyonight" />
 
 <br/><br/>
 
-<img width="80%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ershseth225-blip&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ershseth225-blip&theme=tokyonight" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ershseth225-blip&theme=tokyonight" />
 
 <br/><br/>
 
