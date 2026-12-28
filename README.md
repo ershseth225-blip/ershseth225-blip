@@ -1,77 +1,71 @@
-# Hi, I'm Hitesh Koul 👋
+<!-- ================= BANNER ================= -->
 
-### Aspiring Software Developer | Engineering Student
+<p align="center">
+  <img src="images\Modern Developer Portfolio Banner.png" width="100%" alt="Hitesh Sai Koul Banner" />
+</p>
 
-I enjoy building practical projects, learning new technologies, and turning ideas into working applications.
+<h1 align="left">Hi, I'm Hitesh Sai Koul 👋</h1>
 
-💻 Currently exploring Full-Stack Development  
-🚀 Building projects using React, Node.js and MongoDB  
-📚 Strengthening my programming skills with C  
-🎯 Always learning and improving.
+**Computer Science Engineering Student · Aspiring Full-Stack Developer**
 
----
+I enjoy building web applications, exploring new technologies, and turning ideas into practical projects. I'm passionate about problem-solving, software development, and creating things that people can actually use.
 
-## 👨‍💻 About Me
-
-- 🎓 Engineering student and aspiring developer.
-- 🌱 Learning software development and backend technologies.
-- 🛠️ Built **ERPAY**, an Employee Management System.
-- 💡 Interested in web development, problem-solving and software engineering.
-- 📈 Focused on improving my skills through hands-on projects.
-
----
-
-## 🧰 Tech Stack
-
-**Languages**
- 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-**Backend & Database**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<p align="left">
+  <a href="https://www.linkedin.com/in/hitesh-sai-k-648b52261">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:hiteshkoul225@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.instagram.com/hitesh.ofc/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=ershseth225-blip&color=38BDF8&style=for-the-badge&label=PROFILE+VIEWS" />
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | Description | Technologies |
-|---|---|---|
-| [ERPAY](https://github.com/ershseth225-blip/erpay) | Employee Management System with attendance, leaves and payroll management. | React, Node.js, Express, MongoDB |
-| C Programming Projects | Collection of beginner-friendly C programming projects. | C |
+### 01. ERPAY — Employee Management System
+
+An employee management project designed to organize employee-related operations.
+
+- Employee management
+- Attendance and leave management
+- Payroll-related functionality
+
+**[View Repository →](https://github.com/ershseth225-blip/erpay)**
+
+### 02. Author Website
+
+A dedicated website built to showcase an author's work and online presence.
+
+- Author-focused website
+- Dedicated web presence
+- Live deployment on Vercel
+
+**[GitHub Repository →](https://github.com/ershseth225-blip/Author-website)**
+
+**[Live Website →](https://kaisera-umber.vercel.app/)**
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ershseth225-blip&show_icons=true&theme=tokyonight)
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ershseth225-blip&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ershseth225-blip&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ershseth225-blip&layout=compact&theme=tokyonight)
-
----
-
-## 🤝 Connect With Me
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ershseth225-blip)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ershseth225-blip&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
-### 💭 Always Learning. Always Building. Always Improving. 🚀
+<p align="center">
+  <b>Thanks for visiting my profile!</b>
+  <br/>
+  Always learning. Always building. 🚀
+</p>
