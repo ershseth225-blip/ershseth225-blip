@@ -4,7 +4,7 @@
   <img src="images\Modern Developer Portfolio Banner.png" width="100%" alt="Hitesh Sai Koul Banner" />
 </p>
 
-<h1 align="left">Hi, I'm Hitesh Sai Koul 👋</h1>
+<h1 align="middle">Hi, I'm Hitesh Sai Koul 👋</h1>
 
 **Computer Science Engineering Student · Aspiring Full-Stack Developer**
 
