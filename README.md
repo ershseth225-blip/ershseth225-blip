@@ -6,11 +6,13 @@
 
 <h1 align="middle">Hi, I'm Hitesh Sai Koul 👋</h1>
 
-**Computer Science Engineering Student · Aspiring Full-Stack Developer**
+p align="middle">
+  **Computer Science Engineering Student · Aspiring Full-Stack Developer**
 
 I enjoy building web applications, exploring new technologies, and turning ideas into practical projects. I'm passionate about problem-solving, software development, and creating things that people can actually use.
+</p>
 
-<p align="left">
+<p align="middle">
   <a href="https://www.linkedin.com/in/hitesh-sai-k-648b52261">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
