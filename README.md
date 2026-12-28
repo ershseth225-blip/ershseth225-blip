@@ -50,7 +50,6 @@ I enjoy problem-solving, software development, and creating digital experiences 
 
 <!-- ================= GITHUB STATISTICS ================= -->
 
-## 📊 GitHub Statistics
 
 <div align="center">
 
